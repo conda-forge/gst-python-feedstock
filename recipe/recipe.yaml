@@ -15,7 +15,7 @@ source:
   sha256: d38f4cce390e0d4edb756277b99e4ff152c289ef7e99f9e0306021050e33bc6a
 
 build:
-  number: 0
+  number: 1
   skip: python_impl != 'cpython'
 
 requirements:
@@ -31,7 +31,7 @@ requirements:
       then: libgl-devel
     # These dependencies are only for cos7 platforms
     # expat here is _only_ required for mesa-dri-drivers
-    - pkg-config
+    - pkgconfig
     - meson
     - ninja
   host:
